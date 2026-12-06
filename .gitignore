@@ -1,0 +1,45 @@
+# ===== 凭据 / 登录态：等同密码，绝不入库 =====
+*.info
+*.info.*
+token.info*
+*.bak
+*.bak.*
+*_cookie.txt
+*_cookie.json
+*_cookie2.txt
+*_cookie2.json
+*_cookies.json
+*_token.txt
+*_token.json
+*.jwt
+*_profile/
+*_profile2/
+cred_backup/
+qoder_keeper/config.json
+.env
+.env.*
+!.env.example
+
+# ===== 运行态 / 日志 / 抓取产物 =====
+settings.json
+mm_device.json
+last_run.json
+wbai_last_run.json
+trae_last_run.json
+trae_last_run2.json
+*_last_run.json
+*_last_run2.json
+schedule_plan.json
+balance_history.json
+local_server.log
+checkin.log
+*.log
+capture_logs/
+
+# ===== 构建 / 缓存 =====
+dist/
+build/
+__pycache__/
+*.pyc
+node_modules/
+package-lock.json
